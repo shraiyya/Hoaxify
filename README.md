@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [Femme-js/Hoaxify](https://github.com/Femme-js/Hoaxify). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 ![Hoaxify](https://socialify.git.ci/Femme-js/Hoaxify/image?description=1&font=KoHo&forks=1&issues=1&logo=https%3A%2F%2Fgdurl.com%2FuIyI&owner=1&pattern=Overlapping%20Hexagons&pulls=1&stargazers=1&theme=Light)
 
 # Hoaxify 2.0
